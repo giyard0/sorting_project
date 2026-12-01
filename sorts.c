@@ -51,3 +51,4 @@ void sort_1_5(int mas[], int N){
         mas[i] = mas[maxIndex];
         mas[maxIndex] = tmp;
     }
+}
