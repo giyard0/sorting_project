@@ -37,3 +37,17 @@ void sort_1_4(int mas[], int N){
         mas[j] = mask; //ставим на освободившееся место
     }
 }
+
+void sort_1_5(int mas[], int N){
+    int i, j, maxIndex, tmp;
+    for (i = N - 1; i > 0; i--){//я иду с конца массива к началу; на каждом шаге область поиска  mas[0..i]
+        maxIndex = 0;
+        for (j = 1; j <= i; j++){
+            if (mas[j] > mas[maxIndex])//если встретил элемент больше моего максиума
+                maxIndex = j;//запоминаю его индекс теперь максимум это он
+        }
+        //нашёл максимум и  меняю его местами с последним элементом области (mas[i])
+        tmp = mas[i];
+        mas[i] = mas[maxIndex];
+        mas[maxIndex] = tmp;
+    }
