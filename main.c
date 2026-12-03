@@ -21,6 +21,10 @@ int main(){
     //3. пользователь вводит диапазон чисел
     printf("Enter number range (from and to): ");
     scanf("%d %d", &minVal, &maxVal);
+      if (minVal>maxVal){
+        printf("minVal must be smaller than maxVal\n");
+        return 0;
+    }
 
     //4. пользователь выбирает метод сортировки
     printf("Choose sorting method:\n");
