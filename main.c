@@ -8,7 +8,10 @@ int main(){
 
     //1. пользователь вводит размер массива
     printf("Enter array size: ");
-    scanf("%d", &N);
+    if (scanf ("%d", &N ) !=1){
+        printf("input correct size!\n");
+        return 1;
+    }
 
     //2. пользователь выбирает тип массива
     printf("Choose array type:\n");
@@ -16,7 +19,10 @@ int main(){
     printf("  2 - unordered (reverse ordered)\n");
     printf("  3 - randomly ordered\n");
     printf("Your choice: ");
-    scanf("%d", &arrayType);
+    if (scanf ("%d", &arrayType ) !=1){
+        printf("Need input corect value for array type!\n");
+        return 1;
+    }
 
     //3. пользователь вводит диапазон чисел
     printf("Enter number range (from and to): ");
@@ -33,7 +39,10 @@ int main(){
     printf("  3 - 1.4 Insertion sort algorithm\n");
     printf("  4 - 1.5 Selection sort algorithm\n");
     printf("Your choice: ");
-    scanf("%d", &variant);
+    if (scanf ("%d", &variant ) !=1){
+        printf("Need input corect value for method!\n");
+        return 1;
+    }
 
     //выделяю память под N элементов
     int *mas = (int*)malloc(N * sizeof(int));
