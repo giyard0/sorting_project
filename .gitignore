@@ -2,3 +2,26 @@
 *.exe
 *.o
 program
+
+# Скомпилированные файлы 
+*.exe
+*.out
+program
+a.out
+
+# Объектные файлы компилятора
+*.o
+*.obj
+*.pdb
+
+# Папки со сборками
+build/
+bin/
+obj/
+
+# Настройки VS Code 
+.vscode/
+
+# Служебные файлы операционных систем
+Thumbs.db      # Windows
+.DS_Store      # macOS
