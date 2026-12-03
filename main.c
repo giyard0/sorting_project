@@ -26,7 +26,10 @@ int main(){
 
     //3. пользователь вводит диапазон чисел
     printf("Enter number range (from and to): ");
-    scanf("%d %d", &minVal, &maxVal);
+    if ( scanf("%d %d", &minVal, &maxVal) !=2){
+        printf("number range must be int type !\n");
+        return 0;
+    }
       if (minVal>maxVal){
         printf("minVal must be smaller than maxVal\n");
         return 0;
