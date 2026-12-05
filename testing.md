@@ -63,18 +63,21 @@ Sorted array:      10 10 10 10 10
 
 3)Размер:0 ; вывод: size must be a int type and >0
 
-4)Размер:3.5 ; вывод: size must be a int type and >0 (Программа считывает 3 как размер, а остаток .5 вызывает ошибку на следующем шаге: Need input corect value for array type!)
+(Если введен слишком большой размер массива (например 20000000) malloc может вернуть NULL если памяти недостаточно программа сообщает об этом пользователю)
+4)Размер:20000000(число для примера) ; Тип массива:рандомный ; диапазон чисел :от 10 до 20; метод сортировки: 4 ;  вывод: Memory failed(too big array),try input smaller size!
 
-5)Размер:10 ; Тип массива:abebabe ;вывод: Need input corect value for array type!
+5)Размер:3.5 ; вывод: size must be a int type and >0 (Программа считывает 3 как размер, а остаток .5 вызывает ошибку на следующем шаге: Need input corect value for array type!)
 
-6)Размер:10 ; Тип массива:4 ;вывод: Need input corect value for array type!
+6)Размер:10 ; Тип массива:abebabe ;вывод: Need input corect value for array type!
 
-7)Размер:10 ; Тип массива:-1 ;вывод: Need input corect value for array type!
+7)Размер:10 ; Тип массива:4 ;вывод: Need input corect value for array type!
 
-8)Размер:10 ; Тип массива:3 ;диапазон чисел :от a до b;вывод: number range must be int type !
+8)Размер:10 ; Тип массива:-1 ;вывод: Need input corect value for array type!
 
-9)Размер:10 ; Тип массива:3 ;диапазон чисел :от 10 до 30; метод сортировки: 5 ; вывод: Invalid choice - sorting skipped.
+9)Размер:10 ; Тип массива:3 ;диапазон чисел :от a до b;вывод: number range must be int type !
 
-10)Размер:10 ; Тип массива:3 ;диапазон чисел :от 10 до 30; метод сортировки: -1; вывод: Invalid choice - sorting skipped.
+10)Размер:10 ; Тип массива:3 ;диапазон чисел :от 10 до 30; метод сортировки: 5 ; вывод: Invalid choice - sorting skipped.
+
+11)Размер:10 ; Тип массива:3 ;диапазон чисел :от 10 до 30; метод сортировки: -1; вывод: Invalid choice - sorting skipped.
 
 
