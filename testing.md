@@ -55,7 +55,7 @@ Sorted array:      10 10 10 10 10
 
 3)Размер:5 ; Тип массива:рандомный ; диапазон чисел :от 20 до 10 ; метод сортировки: 3 ;  вывод: minVal must be smaller than maxVal
 
-## 2. Тестирование некорректного ввода 
+## 3. Тестирование некорректного ввода 
 
 1)Размер:a ; вывод: size must be a int type and >0
 
@@ -63,7 +63,7 @@ Sorted array:      10 10 10 10 10
 
 3)Размер:0 ; вывод: size must be a int type and >0
 
-4)Размер:3.5 ; вывод: size must be a int type and >0
+4)Размер:3.5 ; вывод: size must be a int type and >0 (Программа считывает 3 как размер, а остаток .5 вызывает ошибку на следующем шаге: Need input corect value for array type!)
 
 5)Размер:10 ; Тип массива:abebabe ;вывод: Need input corect value for array type!
 

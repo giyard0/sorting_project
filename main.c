@@ -10,7 +10,7 @@ int main(){
     printf("Enter array size: ");
     if (scanf ("%d", &N ) !=1 || N<=0){
         printf("size must be a int type and >0\n");
-        return 1;
+        return 0;
     }
 
     //2. пользователь выбирает тип массива
@@ -21,7 +21,7 @@ int main(){
     printf("Your choice: ");
     if (scanf ("%d", &arrayType ) !=1 || arrayType <1 || arrayType >3 ){
         printf("Need input corect value for array type!\n");
-        return 1;
+        return 0;
     }
 
     //3. пользователь вводит диапазон чисел
@@ -44,11 +44,15 @@ int main(){
     printf("Your choice: ");
     if (scanf ("%d", &variant ) !=1){
         printf("Need input corect value for method!\n");
-        return 1;
+        return 0;
     }
 
     //выделяю память под N элементов
     int *mas = (int*)malloc(N * sizeof(int));
+    if (mas==NULL){//если память не выделилась 
+        printf("Memory failed(too big array),try input smaller size!\n");//вывод ошибки
+        return 1;
+    }
 
     //заполняю массив в зависимости от выбранного типа
     srand(time(NULL));// инициализация генератора псевдослучайных чисел 
