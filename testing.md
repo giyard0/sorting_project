@@ -61,7 +61,18 @@ Sorted array:      10 10 10 10 10
 
 2)Размер:-5 ; вывод: size must be a numeric type and >0
 
+3)
+
 3)Размер:10 ; Тип массива:abebabe ;вывод: Need input corect value for array type!
 
-4)
+4)Размер:10 ; Тип массива:4 ;вывод: Need input corect value for array type!
+
+5)Размер:10 ; Тип массива:-1 ;вывод: Need input corect value for array type!
+
+6)Размер:10 ; Тип массива:3 ;диапазон чисел :от a до b;вывод: number range must be int type !
+
+7)Размер:10 ; Тип массива:3 ;диапазон чисел :от 10 до 30; метод сортировки: 5 ; вывод: Invalid choice - sorting skipped.
+
+8)Размер:10 ; Тип массива:3 ;диапазон чисел :от 10 до 30; метод сортировки: -1; вывод: Invalid choice - sorting skipped.
+
 

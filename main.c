@@ -8,7 +8,7 @@ int main(){
 
     //1. пользователь вводит размер массива
     printf("Enter array size: ");
-    if (scanf ("%d", &N ) !=1 || N<0){
+    if (scanf ("%d", &N ) !=1 || N<=0){
         printf("size must be a numeric type and >0\n");
         return 1;
     }
