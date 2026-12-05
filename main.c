@@ -19,7 +19,7 @@ int main(){
     printf("  2 - unordered (reverse ordered)\n");
     printf("  3 - randomly ordered\n");
     printf("Your choice: ");
-    if (scanf ("%d", &arrayType ) !=1){
+    if (scanf ("%d", &arrayType ) !=1 || arrayType <1 || arrayType >3 ){
         printf("Need input corect value for array type!\n");
         return 1;
     }

@@ -59,5 +59,9 @@ Sorted array:      10 10 10 10 10
 
 1)Размер:a ; вывод: input correct size!
 
-2)
+2)Размер:-5 ; вывод: size must be a numeric type and >0
+
+3)Размер:10 ; Тип массива:abebabe ;вывод: Need input corect value for array type!
+
+4)
 
