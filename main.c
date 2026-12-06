@@ -30,7 +30,7 @@ int main(){
         printf("number range must be int type !\n");
         return 0;
     }
-      if (minVal>maxVal){
+    else if (minVal>maxVal){
         printf("minVal must be smaller than maxVal\n");
         return 0;
     }
@@ -42,7 +42,7 @@ int main(){
     printf("  3 - 1.4 Insertion sort algorithm\n");
     printf("  4 - 1.5 Selection sort algorithm\n");
     printf("Your choice: ");
-    if (scanf ("%d", &variant ) !=1){
+    if (scanf ("%d", &variant ) !=1 || variant <1 || variant >4){
         printf("Need input corect value for method!\n");
         return 0;
     }
@@ -80,10 +80,6 @@ int main(){
             for (i = 0; i < N; i++) 
                 mas[i] = minVal + rand() % (maxVal - minVal + 1);
             break;
-        default:
-            printf("Invalid array type - using random.\n");
-            for (i = 0; i < N; i++) 
-                mas[i] = minVal + rand() % (maxVal - minVal + 1);
     }
 
     printf("Source array:      ");
@@ -97,10 +93,6 @@ int main(){
         case 2: sort_1_3_2(mas, N); break;
         case 3: sort_1_4(mas, N);   break;
         case 4: sort_1_5(mas, N);   break;
-        default:
-            printf("Invalid choice - sorting skipped.\n");
-            free(mas);
-            return 1;
     }
 
     printf("Sorted array:      ");
