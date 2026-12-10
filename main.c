@@ -51,7 +51,7 @@ int main(){
     int *mas = (int*)malloc(N * sizeof(int));
     if (mas==NULL){//если память не выделилась 
         printf("Memory failed(too big array),try input smaller size!\n");//вывод ошибки
-        return 1;
+        return 0;
     }
 
     //заполняю массив в зависимости от выбранного типа
