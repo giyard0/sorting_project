@@ -1,4 +1,6 @@
 #include "sorts.h"
+#include <stdlib.h>
+#include <stddef.h>
 
 void sort_1_2_2(int mas[], int N){
     int i, masi;
@@ -51,4 +53,41 @@ void sort_1_5(int mas[], int N){
         mas[i] = mas[maxIndex];
         mas[maxIndex] = tmp;
     }
+}
+
+int* CreateDArray(int sizeArray, int rangeA, int rangeB, int typeArray) {
+    if (sizeArray <= 0 || rangeA > rangeB) {
+        return NULL;
+    }
+
+    int* arr = (int*)malloc((size_t)sizeArray * sizeof(int));
+    if (arr == NULL) {
+        return NULL;
+    }
+
+    int rangeSize = rangeB - rangeA + 1;
+    if (rangeSize <= 0) rangeSize = 1; // защита от переполнения
+
+    switch (typeArray) {
+        case 1: // упорядоченный по возрастанию
+            for (int i = 0; i < sizeArray; i++) {
+                arr[i] = rangeA + (i % rangeSize);
+            }
+            break;
+
+        case 2: // упорядоченный по убыванию (обратный порядок)
+            for (int i = 0; i < sizeArray; i++) {
+                arr[i] = rangeB - (i % rangeSize);
+            }
+            break;
+
+        case 3: // случайный
+        default:
+            for (int i = 0; i < sizeArray; i++) {
+                arr[i] = rangeA + rand() % rangeSize;
+            }
+            break;
+    }
+
+    return arr;
 }
