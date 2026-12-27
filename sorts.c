@@ -54,20 +54,25 @@ void sort_1_5(int mas[], int N){
         mas[maxIndex] = tmp;
     }
 }
-
+//создание динамического массива 
 int* CreateDArray(int sizeArray, int rangeA, int rangeB, int typeArray) {
     if (sizeArray <= 0 || rangeA > rangeB) {
         return NULL;
     }
-
+//выделяем память под sizearray элем типа int 
+//sizet-приведение к беззнак типу , чтоб при больш sizearray не ьылоо переполн при умнож
+//malloc возв null если память не выделилас 
     int* arr = (int*)malloc((size_t)sizeArray * sizeof(int));
     if (arr == NULL) {
         return NULL;
     }
-
+//сколько уник чисел в диапазоне 
     int rangeSize = rangeB - rangeA + 1;
+//елси рендж очень большой , то он мб переполн и стать отриц , ставим 1 чтоб не делить га 0
+//и не брать отриц модуль
     if (rangeSize <= 0) rangeSize = 1; // защита от переполнения
-
+//i%rangesize нужен чтобы зацикл счетч когда элем в мас>чем  чисел в диап
+//без % мы бы вышл за границ диап и получ числа которых быть не должно 
     switch (typeArray) {
         case 1: // упорядоченный по возрастанию
             for (int i = 0; i < sizeArray; i++) {
